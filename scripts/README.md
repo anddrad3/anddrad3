@@ -7,3 +7,7 @@
 Commit contributions do ano e total do calendário são métricas diferentes. Linguagens vêm do código público reconhecido pelo GitHub; a lista de tecnologias do perfil é editorial. Ranking é cálculo do gerador. Streak pode ser zero; não inventar contribuições, dias ou níveis. Imagens servidas pelo próprio repositório, sem esperar consulta de API ao abrir o perfil.
 
 O portfólio aparece primeiro na estante e mantém o destaque grande acima das tecnologias. Preservar ambos ao reorganizar projetos.
+
+## GIF do portfólio na estante
+
+Reutilizar literalmente `../assets/projetos/livro-matheus-andrade.gif` do destaque (no README da raiz: `./assets/projetos/livro-matheus-andrade.gif`). Usar somente `height="200"`, sem width simultâneo: o GitHub pode acrescentar fundo e aspect-ratio ao player quando recebe as duas medidas. GIF e estante.svg devem ficar em links separados, pois o player de imagens animadas pode esconder o GIF quando há duas imagens no mesmo link. Não achatar a transparência nem gerar uma cópia raster.
