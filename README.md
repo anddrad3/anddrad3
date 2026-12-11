@@ -211,8 +211,8 @@ Me chamo **Matheus Andrade**, tenho 23 anos e sou natural de Franca/SP. Sou Téc
 <table align="center">
   <tr>
     <td align="center" valign="bottom" width="250">
-      <a href="https://anddrad3.github.io/matheus-andrade-livro/" target="_blank"><img width="178" height="200" src="https://raw.githubusercontent.com/anddrad3/anddrad3/main/assets/projetos/livro-matheus-andrade.gif?v=15be140f125f-estante" alt="Portfólio pessoal de Matheus Andrade" /><br/>
-      <img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
+      <a href="https://anddrad3.github.io/matheus-andrade-livro/" target="_blank"><img width="178" height="200" src="https://raw.githubusercontent.com/anddrad3/anddrad3/main/assets/projetos/livro-matheus-andrade.gif?v=15be140f125f-estante" alt="Portfólio pessoal de Matheus Andrade" /></a><br/>
+      <a href="https://anddrad3.github.io/matheus-andrade-livro/" target="_blank"><img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
       <a href="https://anddrad3.github.io/matheus-andrade-livro/" target="_blank"><b>Meu portfólio</b></a><br/>
       <sub>Um livro interativo sobre minha trajetória</sub>
     </td>
