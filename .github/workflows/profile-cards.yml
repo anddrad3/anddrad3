@@ -2,13 +2,15 @@ name: Update profile cards
 
 on:
   schedule:
-    - cron: '23 6,18 * * *'
+    - cron: '17 */3 * * *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - .github/workflows/profile-cards.yml
       - scripts/profile-cards.py
+      - scripts/profile-readme.py
+      - scripts/test_profile_cards.py
 
 permissions:
   contents: read
@@ -39,19 +41,23 @@ jobs:
           options: username=anddrad3&theme=tokyonight&border_radius=10
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Generate fallback statistics from GitHub
+      - name: Generate statistics directly from GitHub
         uses: Pranesh-2005/github-readme-stats-fast-action@9c4d9723a1ee34df420e3abcad994d04a8746e37 # v1.3
         with:
           card: stats
           options: username=anddrad3&show_icons=true&theme=tokyonight&border_radius=10&custom_title=Matheus%20Andrade%20%7C%20GitHub
           path: profile/stats-fallback.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Fetch GHStats and validate all cards
-        run: python3 scripts/profile-cards.py
+      - name: Validate cards and resolve animation frames
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          python3 scripts/profile-cards.py
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: profile-cards
-          path: profile/*.svg
+          path: |
+            profile/*.svg
+            profile/updated.json
           retention-days: 1
           if-no-files-found: error
 
@@ -73,7 +79,8 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add profile/stats.svg profile/top-langs.svg profile/streak.svg
+          python3 scripts/profile-readme.py
+          git add profile/stats.svg profile/top-langs.svg profile/streak.svg profile/updated.json README.md
           if git diff --cached --quiet; then
             exit 0
           fi

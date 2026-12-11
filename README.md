@@ -177,16 +177,20 @@ Me chamo **Matheus Andrade**, tenho 23 anos e sou natural de Franca/SP. Sou Téc
 ### 📊 Estatísticas
 
 <p align="center">
-  <a href="https://ghstats.dev/?username=anddrad3">
-    <img src="./profile/stats.svg" width="495" alt="GitHub Stats de anddrad3 — GHStats" />
+  <a href="https://github.com/anddrad3?tab=overview">
+    <img src="./profile/stats.svg?v=f55ab304651f" width="495" alt="Estatísticas públicas de anddrad3" />
   </a>
 </p>
 <p align="center">
-  <img src="./profile/top-langs.svg" height="195" alt="Linguagens mais usadas nos repositórios públicos de anddrad3" />
-  <img src="./profile/streak.svg" height="195" alt="Contribuições e sequência de dias de anddrad3" />
+  <img src="./profile/top-langs.svg?v=c0e5e1e70396" height="195" alt="Linguagens mais usadas nos repositórios públicos de anddrad3" />
+  <img src="./profile/streak.svg?v=354267d65d4e" height="195" alt="Contribuições e sequência de dias de anddrad3" />
 </p>
 
-<sub>Dados públicos de <a href="https://github.com/anddrad3">anddrad3</a>, atualizados automaticamente duas vezes por dia. Cards: <a href="https://ghstats.dev">GHStats</a> e <a href="https://github.com/Pranesh-2005/github-readme-stats-fast">GitHub Readme Stats Fast</a>. As linguagens representam o código dos repositórios, não o nível de domínio de cada tecnologia.</sub>
+<sub>Dados públicos atualizados automaticamente a cada 3 horas pelo GitHub Actions (sujeito à disponibilidade do agendador). Cards locais: <a href="https://github.com/Pranesh-2005/github-readme-stats-fast">GitHub Readme Stats Fast</a>. Linguagens: proporção do código dos repositórios, não domínio pessoal. A letra do ranking é uma pontuação do gerador, não uma classificação oficial do GitHub.</sub>
+
+<!-- profile-cards-status:start -->
+<sub>Última geração: 11/12/2026 às 06:37 (Brasília). 131 contribuições por commits no ano; 141 contribuições no calendário. São medidas diferentes. O streak segue os dias registrados pelo GitHub.</sub>
+<!-- profile-cards-status:end -->
 
 
 ###
@@ -207,6 +211,12 @@ Me chamo **Matheus Andrade**, tenho 23 anos e sou natural de Franca/SP. Sou Téc
 <table align="center">
   <tr>
     <td align="center" valign="bottom" width="250">
+      <a href="https://anddrad3.github.io/matheus-andrade-livro/" target="_blank"><img height="200" src="./assets/projetos/livro-matheus-andrade.gif" alt="Portfólio pessoal de Matheus Andrade" /><br/>
+      <img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
+      <a href="https://anddrad3.github.io/matheus-andrade-livro/" target="_blank"><b>Meu portfólio</b></a><br/>
+      <sub>Um livro interativo sobre minha trajetória</sub>
+    </td>
+    <td align="center" valign="bottom" width="250">
       <a href="https://amerindia.alwaysdata.net/voz-do-professor/" target="_blank"><img height="200" src="https://lh3.googleusercontent.com/d/1cFVjSt9yCxWT15w81MaA8KZWl14pUrVn" alt="Voz do Professor" /><br/>
       <img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
       <a href="https://amerindia.alwaysdata.net/voz-do-professor/" target="_blank"><b>Voz do Professor</b></a><br/>
@@ -218,21 +228,21 @@ Me chamo **Matheus Andrade**, tenho 23 anos e sou natural de Franca/SP. Sou Téc
       <a href="https://matityahu.alwaysdata.net/" target="_blank"><b>MLG</b></a><br/>
       <sub>Organização pessoal e financeira</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="bottom" width="250">
       <a href="https://amerindia.alwaysdata.net/" target="_blank"><img height="200" src="https://lh3.googleusercontent.com/d/1ioK4CpqQtBGfIzaz-3O_upZjyY57uMwT" alt="Ameríndia" /><br/>
       <img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
       <a href="https://amerindia.alwaysdata.net/" target="_blank"><b>Ameríndia</b></a><br/>
       <sub>Iniciação Científica · PIBIC</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="bottom" width="250">
       <a href="https://github.com/anddrad3/BloqueiaShorts" target="_blank"><img height="200" src="https://lh3.googleusercontent.com/d/1mRv4y-oSz7aFLjdZnx9IWkD0S6rOAAei" alt="Bloqueia Shorts" /><br/>
       <img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
       <a href="https://github.com/anddrad3/BloqueiaShorts" target="_blank"><b>Bloqueia Shorts</b></a><br/>
       <sub>App Android contra os Shorts do YouTube</sub>
     </td>
-    <td colspan="2" align="center" valign="bottom">
+    <td align="center" valign="bottom" width="250">
       <img height="200" src="./assets/projetos/em-breve.svg" alt="Espaço para o próximo projeto" /><br/>
       <img width="230" src="./assets/projetos/estante.svg" alt="" />
       <br/><b>Próximos projetos</b>
