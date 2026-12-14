@@ -231,9 +231,9 @@ Me chamo **Matheus Andrade**, tenho 23 anos e sou natural de Franca/SP. Sou Téc
   </tr>
   <tr>
     <td align="center" valign="bottom" width="250">
-      <a href="https://amerindia.alwaysdata.net/" target="_blank"><img height="200" src="https://lh3.googleusercontent.com/d/1ioK4CpqQtBGfIzaz-3O_upZjyY57uMwT" alt="Ameríndia" /><br/>
+      <a href="https://amerindia-portfolio.vercel.app/" target="_blank"><img height="200" src="https://lh3.googleusercontent.com/d/1ioK4CpqQtBGfIzaz-3O_upZjyY57uMwT" alt="Ameríndia" /><br/>
       <img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
-      <a href="https://amerindia.alwaysdata.net/" target="_blank"><b>Ameríndia</b></a><br/>
+      <a href="https://amerindia-portfolio.vercel.app/" target="_blank"><b>Ameríndia</b></a><br/>
       <sub>Iniciação Científica · PIBIC</sub>
     </td>
     <td align="center" valign="bottom" width="250">
