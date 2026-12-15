@@ -110,7 +110,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="115.7"
+          width="117.01"
           height="8"
           fill="#f1e05a"
         />
@@ -118,9 +118,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="115.7"
+          x="117.01"
           y="0"
-          width="92.81"
+          width="96.62"
           height="8"
           fill="#e34c26"
         />
@@ -128,9 +128,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="208.51"
+          x="213.63"
           y="0"
-          width="28.44"
+          width="28.97"
           height="8"
           fill="#663399"
         />
@@ -138,9 +138,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="236.95"
+          x="242.6"
           y="0"
-          width="16.64"
+          width="14.879999999999999"
           height="8"
           fill="#3572A5"
         />
@@ -148,19 +148,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="243.58999999999997"
+          x="247.48"
           y="0"
-          width="13.64"
-          height="8"
-          fill="#4F5D95"
-        />
-
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="247.22999999999996"
-          y="0"
-          width="12.33"
+          width="12.43"
           height="8"
           fill="#A97BFF"
         />
@@ -168,21 +158,31 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="249.55999999999997"
+          x="249.91"
           y="0"
-          width="10.34"
+          width="10.07"
           height="8"
-          fill="#878787"
+          fill="#384d54"
         />
 
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="249.89999999999998"
+          x="249.98"
           y="0"
-          width="10.1"
+          width="10.02"
           height="8"
-          fill="#012456"
+          fill="#89e051"
+        />
+
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="250"
+          y="0"
+          width="10.01"
+          height="8"
+          fill="#C1F12E"
         />
 
 
@@ -191,56 +191,56 @@
     <g class="stagger" style="">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 46.28%
+        JavaScript 46.80%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 37.12%
+        HTML 38.65%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 11.38%
+        CSS 11.59%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 2.66%
+        Python 1.95%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="">
-      <circle cx="5" cy="6" r="5" fill="#4F5D95" />
+      <circle cx="5" cy="6" r="5" fill="#A97BFF" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PHP 1.45%
+        Kotlin 0.97%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="">
-      <circle cx="5" cy="6" r="5" fill="#A97BFF" />
+      <circle cx="5" cy="6" r="5" fill="#384d54" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Kotlin 0.93%
+        Dockerfile 0.03%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="">
-      <circle cx="5" cy="6" r="5" fill="#878787" />
+      <circle cx="5" cy="6" r="5" fill="#89e051" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Hack 0.13%
+        Shell 0.01%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="">
-      <circle cx="5" cy="6" r="5" fill="#012456" />
+      <circle cx="5" cy="6" r="5" fill="#C1F12E" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PowerShell 0.04%
+        Batchfile 0.00%
       </text>
     </g>
   </g></g>
