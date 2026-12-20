@@ -182,14 +182,14 @@ Me chamo **Matheus Andrade**, tenho 23 anos e sou natural de Franca/SP. Sou Téc
   </a>
 </p>
 <p align="center">
-  <img src="./profile/top-langs.svg?v=1bbe353bb615" height="195" alt="Linguagens mais usadas nos repositórios públicos de anddrad3" />
+  <img src="./profile/top-langs.svg?v=6ef52963b79f" height="195" alt="Linguagens mais usadas nos repositórios públicos de anddrad3" />
   <img src="./profile/streak.svg?v=a6a092c5fe8b" height="195" alt="Contribuições e sequência de dias de anddrad3" />
 </p>
 
 <sub>Dados públicos atualizados automaticamente a cada 3 horas pelo GitHub Actions (sujeito à disponibilidade do agendador). Cards locais: <a href="https://github.com/Pranesh-2005/github-readme-stats-fast">GitHub Readme Stats Fast</a>. Linguagens: proporção do código dos repositórios, não domínio pessoal. A letra do ranking é uma pontuação do gerador, não uma classificação oficial do GitHub.</sub>
 
 <!-- profile-cards-status:start -->
-<sub>Última geração: 20/12/2026 às 02:03 (Brasília). 181 contribuições por commits no ano; 210 contribuições no calendário. São medidas diferentes. O streak segue os dias registrados pelo GitHub.</sub>
+<sub>Última geração: 20/12/2026 às 09:19 (Brasília). 181 contribuições por commits no ano; 210 contribuições no calendário. São medidas diferentes. O streak segue os dias registrados pelo GitHub.</sub>
 <!-- profile-cards-status:end -->
 
 
