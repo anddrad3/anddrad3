@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Matheus Andrade | GitHub, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits in 2026 : 171, Total PRs: 0, Total Issues: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits in 2026 : 181, Total PRs: 0, Total Issues: 1, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -72,7 +72,7 @@
       transform-origin: -10px 8px;
       transform: rotate(-90deg);
 
-        stroke-dashoffset: 219.67642496973087;
+        stroke-dashoffset: 218.3907553192049;
 
     }
 
@@ -164,7 +164,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >171</text>
+      >181</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="" transform="translate(25, 0)">
@@ -194,7 +194,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >0</text>
+      >1</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="" transform="translate(25, 0)">
