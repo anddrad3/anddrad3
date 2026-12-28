@@ -217,9 +217,9 @@ Me chamo **Matheus Andrade**, tenho 23 anos e sou natural de Franca/SP. Sou Téc
       <sub>Um livro interativo sobre minha trajetória</sub>
     </td>
     <td align="center" valign="bottom" width="250">
-      <a href="https://amerindia.alwaysdata.net/voz-do-professor/" target="_blank"><img height="200" src="https://lh3.googleusercontent.com/d/1cFVjSt9yCxWT15w81MaA8KZWl14pUrVn" alt="Voz do Professor" /><br/>
+      <a href="https://vozdoprofessor.com.br/" target="_blank"><img height="200" src="https://lh3.googleusercontent.com/d/1cFVjSt9yCxWT15w81MaA8KZWl14pUrVn" alt="Voz do Professor" /><br/>
       <img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
-      <a href="https://amerindia.alwaysdata.net/voz-do-professor/" target="_blank"><b>Voz do Professor</b></a><br/>
+      <a href="https://vozdoprofessor.com.br/" target="_blank"><b>Voz do Professor</b></a><br/>
       <sub>Pesquisa de mestrado</sub>
     </td>
     <td align="center" valign="bottom" width="250">
