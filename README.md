@@ -263,6 +263,14 @@ Me chamo **Matheus Andrade**, tenho 23 anos e sou natural de Franca/SP. Sou Téc
       <sub>Biblioteca pessoal com estante 3D</sub>
     </td>
     <td align="center" valign="bottom" width="250">
+      <a href="https://anddrad3.github.io/lousa/" target="_blank"><img height="200" src="./assets/projetos/lousa.gif" alt="Lousa" /></a><br/>
+      <a href="https://anddrad3.github.io/lousa/" target="_blank"><img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
+      <a href="https://anddrad3.github.io/lousa/" target="_blank"><b>Lousa</b></a><br/>
+      <sub>Mapa mental com prints das aulas</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="bottom" colspan="3">
       <img height="200" src="./assets/projetos/em-breve.svg" alt="Espaço para o próximo projeto" /><br/>
       <img width="230" src="./assets/projetos/estante.svg" alt="" />
       <br/><b>Próximos projetos</b>
