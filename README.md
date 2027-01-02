@@ -270,7 +270,13 @@ Me chamo **Matheus Andrade**, tenho 23 anos e sou natural de Franca/SP. Sou Téc
     </td>
   </tr>
   <tr>
-    <td align="center" valign="bottom" colspan="3">
+    <td align="center" valign="bottom" width="250">
+      <a href="https://anddrad3.github.io/rotina/" target="_blank"><img height="200" src="./assets/projetos/rotina.gif" alt="Rotina" /></a><br/>
+      <a href="https://anddrad3.github.io/rotina/" target="_blank"><img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
+      <a href="https://anddrad3.github.io/rotina/" target="_blank"><b>Rotina</b></a><br/>
+      <sub>Escreva como fala e o card vai para o dia certo</sub>
+    </td>
+    <td align="center" valign="bottom" colspan="2">
       <img height="200" src="./assets/projetos/em-breve.svg" alt="Espaço para o próximo projeto" /><br/>
       <img width="230" src="./assets/projetos/estante.svg" alt="" />
       <br/><b>Próximos projetos</b>
