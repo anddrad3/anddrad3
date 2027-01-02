@@ -254,7 +254,7 @@ Me chamo **Matheus Andrade**, tenho 23 anos e sou natural de Franca/SP. Sou Téc
       <a href="https://anddrad3.github.io/anilha/" target="_blank"><img height="200" src="./assets/projetos/anilha.gif" alt="Anilha" /></a><br/>
       <a href="https://anddrad3.github.io/anilha/" target="_blank"><img width="230" src="./assets/projetos/estante.svg" alt="" /></a><br/>
       <a href="https://anddrad3.github.io/anilha/" target="_blank"><b>Anilha</b></a><br/>
-      <sub>Treinos em uma tela só</sub>
+      <sub>Treinos, foto e vídeo da evolução</sub>
     </td>
     <td align="center" valign="bottom" width="250">
       <a href="https://anddrad3.github.io/livrario/" target="_blank"><img height="200" src="./assets/projetos/livrario.gif" alt="Livrário" /></a><br/>
